@@ -13,7 +13,6 @@ import java.util.List;
 @RestController
 public class HomeController {
 
-    @Autowired
     MyService service;
 
     @GetMapping

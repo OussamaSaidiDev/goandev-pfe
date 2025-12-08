@@ -9,6 +9,6 @@ public class ServiceA implements MyService {
 
     @Override
     public String sayHello() {
-        return "Hello From Service B";
+        return "Hello From Service A";
     }
 }
