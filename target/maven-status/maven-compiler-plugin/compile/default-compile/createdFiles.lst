@@ -1,0 +1,5 @@
+com\pfe\test\spring\model\Stagiaire.class
+com\pfe\test\spring\Application.class
+com\pfe\test\spring\repo\StagiaireRepository.class
+com\pfe\test\spring\controller\HomeController.class
+com\pfe\test\spring\service\StagiaireService.class
